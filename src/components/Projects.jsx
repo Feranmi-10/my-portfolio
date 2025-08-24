@@ -6,12 +6,12 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "Fylo Landing Page",
-      description: "A Pratical website for front-end course ",
-      technologies: ["Html", "Css", "Javascript"],
+      title: "MovieHub Page",
+      description: "A pratical Movie Webpage",
+      technologies: ["Javascript", "Vite", "React"],
       image: "/project1.jpg",
-      liveUrl: "#",
-      githubUrl: "https://feranmi-10.github.io"
+      liveUrl: "https://movie-hubs-mu.vercel.app/",
+      githubUrl: "https://movie-hubs-mu.vercel.app/"
     },
     {
       id: 2,
@@ -19,7 +19,7 @@ const Projects = () => {
       description: "A simple frontend site used by hospital",
       technologies: ["HTML", "JAVASCRIP", "CSS", ],
       image: "/project2.jpg",
-      liveUrl: "#",
+      liveUrl: "https://feranmi-10.github.io/gender.github.io/",
       githubUrl: "https://feranmi-10.github.io/gender.github.io/"
     },
     {
@@ -28,7 +28,7 @@ const Projects = () => {
       description: "A web game for guessing random number",
       technologies: ["React", "Vite", "Javascript"],
       image: "/project3.jpg",
-      liveUrl: "#",
+      liveUrl: "https://feranmi-10.github.io/guess-my-number/",
       githubUrl: "https://feranmi-10.github.io/guess-my-number/"
     }
   ];
