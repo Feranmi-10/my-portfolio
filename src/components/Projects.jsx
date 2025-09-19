@@ -24,12 +24,12 @@ const Projects = () => {
     },
     {
       id: 3,
-      title: "Guess my Number",
-      description: "A web game for guessing random number",
-      technologies: ["React", "Vite", "Javascript"],
+      title: "Ultimate F.A",
+      description: "A full website for a football team",
+      technologies: ["Html", "CSS", "Javascript"],
       image: "/project3.jpg",
-      liveUrl: "https://feranmi-10.github.io/guess-my-number/",
-      githubUrl: "https://feranmi-10.github.io/guess-my-number/"
+      liveUrl: "https://feranmi-10.github.io/Ultimate/",
+      githubUrl: "https://feranmi-10.github.io/Ultimate/"
     }
   ];
 
