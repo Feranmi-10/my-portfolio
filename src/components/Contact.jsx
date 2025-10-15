@@ -22,8 +22,8 @@ const Contact = () => {
     setIsLoading(true);
 
     // === REPLACE THESE WITH YOUR ACTUAL VALUES ===
-    const serviceID = 'service_fe5t2o6';        // From Email Services
-    const templateID = 'template_oms83ua';      // From Email Templates
+    const serviceID = 'service_3welg4x';        // From Email Services
+    const templateID = 'template_dlfhokh';      // From Email Templates
     const userID = 'WkpSexO7J3fPkNJ3S';              // From API Keys
 
     // Get current date and time
@@ -51,7 +51,7 @@ const Contact = () => {
     emailjs.send(serviceID, templateID, templateParams, userID)
     .then((result) => {
       console.log('Email sent successfully:', result.text);
-      alert('Message sent successfully! I\'ll get back to you soon.');
+      alert('Message sent successfully! I"ll get back to you soon.');
       setFormData({ name: '', email: '', message: '' });
     })
     .catch((error) => {
